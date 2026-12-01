@@ -1,14 +1,14 @@
 {
- "updated": "30-11-2026 18:00",
+ "updated": "01-12-2026 07:31",
  "ind": {
-  "fecha": "30-11-2026",
-  "uf": "41.439,89",
-  "usd": "1.033,62",
-  "eur": "1.130,63"
+  "fecha": "01-12-2026",
+  "uf": "41.446,78",
+  "usd": "1.034,97",
+  "eur": "1.125,21"
  },
  "resumen": [
   {
-   "t": "Ministro del trabajo tomas rau subio el desempleo porque hay mas gente buscando trabajo",
+   "t": "El cobre entra en mercado bajista ante incertidumbre por la ia y debilidad de la demanda china",
    "d": ""
   },
   {
@@ -16,19 +16,24 @@
    "d": ""
   },
   {
+   "t": "Cobre bajo presion el sueldo de chile anota su peor caida mensual desde 2011",
+   "d": ""
+  },
+  {
    "t": "Telefonica pone a la venta la empresa de fibra onnet para sellar su salida de chile",
    "d": ""
   },
   {
-   "t": "Tasa de desocupacion llegha al 10 y anota nuevo maximo",
-   "d": ""
-  },
-  {
-   "t": "Mal precedente para el imacec produccion industrial y actividad del comercio caen en octubre",
+   "t": "Sueldo sobre 312 millones en 10 meses enap busca a nuevo gerente general tras renuncia de friedmann",
    "d": ""
   }
  ],
  "bio": [
+  [
+   "Sueldo sobre 312 millones en 10 meses enap busca a nuevo gerente general tras renuncia de friedmann",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/01/sueldo-sobre-312-millones-en-10-meses-enap-busca-a-nuevo-gerente-general-tras-renuncia-de-friedmann.shtml",
+   "01-12"
+  ],
   [
    "Programa carozzi vigentes busca integrar a distintas generaciones con capacitaciones y empleos",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/30/programa-carozzi-vigentes-busca-integrar-a-distintas-generaciones-con-capacitaciones-y-empleos.shtml",
@@ -45,6 +50,21 @@
    "30-11"
   ],
   [
+   "El cobre entra en mercado bajista ante incertidumbre por la ia y debilidad de la demanda china",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/24/el-cobre-entra-en-mercado-bajista-ante-incertidumbre-por-la-ia-y-debilidad-de-la-demanda-china.shtml",
+   "24-11"
+  ],
+  [
+   "Mineria anotaria su menor produccion en 20 anos entre problemas estructurales y crisis en codelco",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/mineria-anotaria-su-menor-produccion-en-20-anos-entre-problemas-estructurales-y-crisis-en-codelco.shtml",
+   "30-11"
+  ],
+  [
+   "Cobre bajo presion el sueldo de chile anota su peor caida mensual desde 2011",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/cobre-bajo-presion-el-sueldo-de-chile-anota-su-peor-caida-mensual-desde-2011.shtml",
+   "30-11"
+  ],
+  [
    "Accionistas de entel aprueban venta de filial en peru por mas de us1 700 millones",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/30/accionistas-de-entel-aprueban-venta-de-filial-en-peru-por-mas-de-us1-700-millones.shtml",
    "30-11"
@@ -58,48 +78,28 @@
    "Ceo de millicon se reunira con kast en medio de reestructuracion y despidos en movistar en chile",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/30/ceo-de-millicon-se-reunira-con-kast-en-medio-de-reestructuracion-y-despidos-en-movistar-en-chile.shtml",
    "30-11"
-  ],
-  [
-   "Tasa de desocupacion llegha al 10 y anota nuevo maximo",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/27/tasa-de-desocupacion-llegha-al-10-y-anota-nuevo-maximo.shtml",
-   "27-11"
-  ],
-  [
-   "Ministro del trabajo tomas rau subio el desempleo porque hay mas gente buscando trabajo",
-   "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/11/27/ministro-del-trabajo-tomas-rau-subio-el-desempleo-porque-hay-mas-gente-buscando-trabajo.shtml",
-   "27-11"
-  ],
-  [
-   "Mal precedente para el imacec produccion industrial y actividad del comercio caen en octubre",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/mal-precedente-para-el-imacec-produccion-industrial-y-actividad-del-comercio-caen-en-octubre.shtml",
-   "30-11"
-  ],
-  [
-   "La nube que cuelga sobre la economia de chile mas de un millon de desempleados y actividad a la baja",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/la-nube-que-cuelga-sobre-la-economia-de-chile-mas-de-un-millon-de-desempleados-y-actividad-a-la-baja.shtml",
-   "30-11"
   ]
  ],
  "coop": [
   [
-   "Cadena perpetua para autor del femicidio que inspiró la \"ley Micaela\" en Argentina",
-   "https://www.cooperativa.cl/noticias/mundo/argentina/cadena-perpetua-para-autor-del-femicidio-que-inspiro-la-ley-micaela-en/2026-11-30/173746.html",
-   "30 Nov"
+   "Cartelera de conciertos 2026 en Chile",
+   "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
+   "01 Dec"
   ],
   [
-   "[Streaming] Acusación contra Rabat en la recta final: bancadas argumentan sus votos",
-   "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/streaming-acusacion-contra-rabat-en-la-recta-final-bancadas/2026-11-30/092733.html",
-   "30 Nov"
+   "Anthropic retrasó su próximo modelo de IA para reforzar la seguridad y urgió más controles",
+   "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/anthropic-retraso-su-proximo-modelo-de-ia-para-reforzar-la-seguridad-y/2026-12-01/000733.html",
+   "01 Dec"
   ],
   [
-   "Henry Cavill encabeza el primer vistazo a la película de \"Voltron\"",
-   "https://www.cooperativa.cl/noticias/magazine/cine/henry-cavill-encabeza-el-primer-vistazo-a-la-pelicula-de-voltron/2026-11-30/170015.html",
-   "30 Nov"
+   "Nervios, expectativas y nuevas oportunidades en el primer día de una PAES récord",
+   "https://www.cooperativa.cl/noticias/pais/educacion/admision-universitaria/nervios-expectativas-y-nuevas-oportunidades-en-el-primer-dia-de-una/2026-12-01/004654.html",
+   "01 Dec"
   ],
   [
-   "Ariel Leporati: \"Marruecos nos ganó bien, no tenemos excusas\"",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/mundial-sub-17/ariel-leporati-marruecos-nos-gano-bien-no-tenemos-excusas/2026-11-30/172818.html",
-   "30 Nov"
+   "La CIA mintió y ocultó datos sobre Lee Harvey Oswald, según informe del Congreso de EE.UU.",
+   "https://www.cooperativa.cl/noticias/mundo/ee-uu/cia/la-cia-mintio-y-oculto-datos-sobre-lee-harvey-oswald-segun-informe-del/2026-12-01/002811.html",
+   "01 Dec"
   ]
  ]
 }
