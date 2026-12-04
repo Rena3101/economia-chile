@@ -1,104 +1,89 @@
 {
- "updated": "03-12-2026 08:07",
+ "updated": "04-12-2026 04:39",
  "ind": {
-  "fecha": "03-12-2026",
-  "uf": "41.460,56",
-  "usd": "1.024,61",
-  "eur": "1.110,57"
+  "fecha": "04-12-2026",
+  "uf": "41.467,45",
+  "usd": "1.026,10",
+  "eur": "1.109,66"
  },
  "resumen": [
   {
-   "t": "Gobierno sella con quiborax el primer contrato especial de litio con una empresa privada",
+   "t": "Millicom cierra la compra de entel peru por us1 714 millones y amplia tigo a 13 mercados",
    "d": ""
   },
   {
-   "t": "Lo mejor del capitalismo de eeuu elite financiera y empresarial destaca la vida de warren buffett",
+   "t": "Que tanto pesa el vino en la economia de chile asi han caido las exportaciones en los ultimos anos",
    "d": ""
   },
   {
-   "t": "Programa carozzi vigentes busca integrar a distintas generaciones con capacitaciones y empleos",
+   "t": "Peso chileno fue el cuarto mas devaluado por alza del dolar y banco central descarta intervenir",
    "d": ""
   },
   {
-   "t": "Justicia condena a quiborax por dano ambiental empresa dice que fallo despeja incertidumbre",
+   "t": "Rectora de la UdeC emplazó a Quiroz: \"La investigación no es un gasto; es una inversión\"",
    "d": ""
   },
   {
-   "t": "Muere el billonario warren buffet exdirector ejecutivo de berkshire hathaway a los 96 anos",
+   "t": "Las razones del sii tras la cuestionada decision para que casas de apuestas ilegales tributen en chile",
    "d": ""
   }
  ],
  "bio": [
   [
-   "Muere el billonario warren buffet exdirector ejecutivo de berkshire hathaway a los 96 anos",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/01/muere-el-billonario-warren-buffet-exdirector-ejecutivo-de-berkshire-hathaway-a-los-96-anos.shtml",
+   "Millicom cierra la compra de entel peru por us1 714 millones y amplia tigo a 13 mercados",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/01/millicom-cierra-la-compra-de-entel-peru-por-us1-714-millones-y-amplia-tigo-a-13-mercados.shtml",
    "01-12"
   ],
   [
-   "Quien era warren buffett el oraculo de omaha que convirtio la paciencia en una fortuna",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/02/quien-era-warren-buffett-el-oraculo-de-omaha-que-convirtio-la-paciencia-en-una-fortuna.shtml",
-   "02-12"
+   "Las razones del sii tras la cuestionada decision para que casas de apuestas ilegales tributen en chile",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/06/04/las-razones-del-sii-tras-la-cuestionada-decision-para-que-casas-de-apuestas-ilegales-tributen-en-chile.shtml",
+   "04-06"
   ],
   [
-   "Los 8 secretos del apodado guru de las inversiones esto aplico para ganar dinero y multiplicarlo",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/08/24/los-8-secretos-del-apodado-guru-de-las-inversiones-esto-aplico-para-ganar-dinero-y-multiplicarlo.shtml",
-   "24-08"
+   "Sii recauda mas de 19 mil millones por primer cobro del iva a casas de apuestas ilegales",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/03/sii-recauda-mas-de-19-mil-millones-por-primer-cobro-del-iva-a-casas-de-apuestas-ilegales.shtml",
+   "03-12"
   ],
   [
-   "Lo mejor del capitalismo de eeuu elite financiera y empresarial destaca la vida de warren buffett",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/02/lo-mejor-del-capitalismo-de-eeuu-elite-financiera-y-empresarial-destaca-la-vida-de-warren-buffett.shtml",
-   "02-12"
+   "Gobierno publica la categoria del vino bajo alcohol ante un mundo que bebe cada vez menos",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/09/11/gobierno-publica-la-categoria-del-vino-bajo-alcohol-ante-un-mundo-que-bebe-cada-vez-menos.shtml",
+   "11-09"
   ],
   [
-   "Enap invertira mas de us600 millones en magallanes e incluye proyecto de exploracion con fracking",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/07/14/enap-invertira-mas-de-us600-millones-en-magallanes-e-incluye-proyecto-de-exploracion-con-fracking.shtml",
-   "14-07"
+   "La encrucijada del vino chileno busca reinventarse y liderar en plena crisis global del alcohol",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/19/la-encrucijada-del-vino-chileno-busca-reinventarse-y-liderar-en-plena-crisis-global-del-alcohol.shtml",
+   "19-11"
   ],
   [
-   "Por economicamente inviable el mayor proyecto de hidrogeno verde en chile se quedo solo en el papel",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/17/por-economicamente-inviable-el-mayor-proyecto-de-hidrogeno-verde-en-chile-se-quedo-solo-en-el-papel.shtml",
-   "17-11"
+   "Crisis global del vino resuena en chile mas de 20 mil hectareas de vinedos se han perdido desde 2019",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/10/02/crisis-global-del-vino-resuena-en-chile-mas-de-20-mil-hectareas-de-vinedos-se-han-perdido-desde-2019.shtml",
+   "02-10"
   ],
   [
-   "Enap estudiara proyecto para abastecer de energia a futuros centros de datos en magallanes",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/02/enap-estudiara-proyecto-para-abastecer-de-energia-a-futuros-centros-de-datos-en-magallanes.shtml",
-   "02-12"
+   "Que tanto pesa el vino en la economia de chile asi han caido las exportaciones en los ultimos anos",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/03/que-tanto-pesa-el-vino-en-la-economia-de-chile-asi-han-caido-las-exportaciones-en-los-ultimos-anos.shtml",
+   "03-12"
   ],
   [
-   "Programa carozzi vigentes busca integrar a distintas generaciones con capacitaciones y empleos",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/30/programa-carozzi-vigentes-busca-integrar-a-distintas-generaciones-con-capacitaciones-y-empleos.shtml",
-   "30-11"
+   "Sma formula cargos a compania minera cerro colorado por incumplimientos ambientales en fase de cierre",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/03/sma-formula-cargos-a-compania-minera-cerro-colorado-por-incumplimientos-ambientales-en-fase-de-cierre.shtml",
+   "03-12"
   ],
   [
-   "Gobierno sella con quiborax el primer contrato especial de litio con una empresa privada",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/08/25/gobierno-sella-con-quiborax-el-primer-contrato-especial-de-litio-con-una-empresa-privada.shtml",
-   "25-08"
+   "Dolar sube hacia niveles de 1 025 en medio de un fortalecimiento global de la divisa",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/03/dolar-sube-hacia-niveles-de-1-025-en-medio-de-un-fortalecimiento-global-de-la-divisa.shtml",
+   "03-12"
   ],
   [
-   "Justicia condena a quiborax por dano ambiental empresa dice que fallo despeja incertidumbre",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/02/justicia-condena-a-quiborax-por-dano-ambiental-empresa-dice-que-fallo-despeja-incertidumbre.shtml",
-   "02-12"
+   "Peso chileno fue el cuarto mas devaluado por alza del dolar y banco central descarta intervenir",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/26/peso-chileno-fue-el-cuarto-mas-devaluado-por-alza-del-dolar-y-banco-central-descarta-intervenir.shtml",
+   "26-11"
   ]
  ],
  "coop": [
   [
-   "Superintendente: No hay un problema inminente de corte de agua, pero podría llegar",
-   "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/superintendente-no-hay-un-problema-inminente-de-corte-de-agua-pero/2026-12-03/075525.html",
-   "03 Dec"
-  ],
-  [
-   "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
-   "30 Nov"
-  ],
-  [
-   "La U desafía a Coquimbo Unido en busca de una ventaja clave en semifinales de la Copa Chile",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-desafia-a-coquimbo-unido-en-busca-de-una-ventaja-clave-en/2026-12-02/234713.html",
-   "02 Dec"
-  ],
-  [
-   "Alemania: \"No nos dejaremos intimidar y seguiremos apoyando a Ucrania, aunque sea peligroso\"",
-   "https://www.cooperativa.cl/noticias/mundo/europa/ucrania/alemania-no-nos-dejaremos-intimidar-y-seguiremos-apoyando-a-ucrania/2026-12-03/001102.html",
+   "Rectora de la UdeC emplazó a Quiroz: \"La investigación no es un gasto; es una inversión\"",
+   "https://www.cooperativa.cl/noticias/economia/presupuesto/rectora-de-la-udec-emplazo-a-quiroz-la-investigacion-no-es-un-gasto/2026-12-03/223524.html",
    "03 Dec"
   ]
  ]
