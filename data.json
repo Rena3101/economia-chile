@@ -1,12 +1,16 @@
 {
- "updated": "05-12-2026 03:58",
+ "updated": "05-12-2026 13:17",
  "ind": {
-  "fecha": "04-12-2026",
-  "uf": "41.467,45",
+  "fecha": "05-12-2026",
+  "uf": "41.474,35",
   "usd": "1.026,10",
   "eur": "1.109,66"
  },
  "resumen": [
+  {
+   "t": "Empresas chilenas en peru y la recesion tecnica yo este ano quiero meterle plata a las filiales",
+   "d": ""
+  },
   {
    "t": "Ingresos del gobierno central suben casi 19 en octubre favorecidos por los altos precios del cobre",
    "d": ""
@@ -22,13 +26,14 @@
   {
    "t": "Empresas destacan nueva planta de esmax en puerto montt aumentara abastecimiento de diesel",
    "d": ""
-  },
-  {
-   "t": "Esmax filial de aramco abastecera el 100 de operaciones mineras sqm y novandino litio por tres anos",
-   "d": ""
   }
  ],
  "bio": [
+  [
+   "Empresas chilenas en peru y la recesion tecnica yo este ano quiero meterle plata a las filiales",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/05/empresas-chilenas-en-peru-y-la-recesion-tecnica-yo-este-ano-quiero-meterle-plata-a-las-filiales.shtml",
+   "05-12"
+  ],
   [
    "Ingresos del gobierno central suben casi 19 en octubre favorecidos por los altos precios del cobre",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/01/ingresos-del-gobierno-central-suben-casi-19-en-octubre-favorecidos-por-los-altos-precios-del-cobre.shtml",
@@ -73,33 +78,13 @@
    "Notco aplica despidos en chile y eeuu incluyendo altos ejecutivos",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/07/31/notco-aplica-despidos-en-chile-y-eeuu-incluyendo-altos-ejecutivos.shtml",
    "31-07"
-  ],
-  [
-   "Notco vende operaciones en brasil y su negocio en mexico habria cerrado sin compradores",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/09/08/notco-vende-operaciones-en-brasil-y-su-negocio-en-mexico-habria-cerrado-sin-compradores.shtml",
-   "08-09"
   ]
  ],
  "coop": [
   [
-   "Gorillaz regresó a Chile con un viaje sensorial de otro mundo",
-   "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/gorillaz-regreso-a-chile-con-un-viaje-sensorial-de-otro-mundo/2026-12-05/012905.html",
+   "Senado reconoció a empresas e instituciones líderes en inclusión",
+   "https://www.cooperativa.cl/noticias/pais/salud/discapacidad/senado-reconocio-a-empresas-e-instituciones-lideres-en-inclusion/2026-12-05/121933.html",
    "05 Dec"
-  ],
-  [
-   "Filtración de cuestionada autenticidad enfrenta a Rusia con Francia y Reino Unido",
-   "https://www.cooperativa.cl/noticias/mundo/europa/ucrania/filtracion-de-cuestionada-autenticidad-enfrenta-a-rusia-con-francia-y/2026-12-05/005005.html",
-   "05 Dec"
-  ],
-  [
-   "Descarados turistas franceses fueron sorprendidos fumando en Torres del Paine y rechazan pagar multa",
-   "https://www.cooperativa.cl/noticias/pais/policial/descarados-turistas-franceses-fueron-sorprendidos-fumando-en-torres-del/2026-12-05/001808.html",
-   "05 Dec"
-  ],
-  [
-   "La solitaria y cabizbaja salida de Iván Poduje de La Moneda",
-   "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/la-solitaria-y-cabizbaja-salida-de-ivan-poduje-de-la-moneda/2026-12-04/230009.html",
-   "04 Dec"
   ]
  ]
 }
