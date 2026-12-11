@@ -1,22 +1,14 @@
 {
- "updated": "10-12-2026 20:54",
+ "updated": "11-12-2026 11:28",
  "ind": {
-  "fecha": "10-12-2026",
-  "uf": "41.509,95",
-  "usd": "1.024,18",
-  "eur": "1.113,60"
+  "fecha": "11-12-2026",
+  "uf": "41.517,96",
+  "usd": "1.029,09",
+  "eur": "1.110,85"
  },
  "resumen": [
   {
-   "t": "Argentina alista de los mayores proyectos de cobre del mundo que se extiende por territorio chileno",
-   "d": ""
-  },
-  {
-   "t": "Reserva federal de eeuu aprueba alza de tasas en 25 puntos",
-   "d": ""
-  },
-  {
-   "t": "El ipc de estados unidos se situa en el 37 en noviembre",
+   "t": "Ia ciberseguridad y deuda fiscal los riesgos del escenario global que levanta el banco central",
    "d": ""
   },
   {
@@ -24,35 +16,53 @@
    "d": ""
   },
   {
-   "t": "Uno de los proyectos mineros mas grandes del mundo esta a punto de ejecutarse entre chile y argentina",
+   "t": "Las bolsas de asia se tinen de rojo tras las caidas de wall street entre dudas por la ia",
+   "d": ""
+  },
+  {
+   "t": "Bancoestado obtiene 9o lugar en marcas ciudadanas destacan presencia positiva y aporte al pais",
+   "d": ""
+  },
+  {
+   "t": "Bancoestado concreto mas de 2 100 capacitaciones en educacion financiera en todo chile durante 2026",
    "d": ""
   }
  ],
  "bio": [
   [
-   "Uno de los proyectos mineros mas grandes del mundo esta a punto de ejecutarse entre chile y argentina",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/03/uno-de-los-proyectos-mineros-mas-grandes-del-mundo-esta-a-punto-de-ejecutarse-entre-chile-y-argentina.shtml",
-   "03-12"
-  ],
-  [
-   "Argentina alista de los mayores proyectos de cobre del mundo que se extiende por territorio chileno",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/04/23/argentina-alista-de-los-mayores-proyectos-de-cobre-del-mundo-que-se-extiende-por-territorio-chileno.shtml",
-   "23-04"
-  ],
-  [
-   "Ceo de vicuna expone ventaja minera de argentina ante chile la electricidad cuesta hasta un 40 menos",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/10/ceo-de-vicuna-expone-ventaja-minera-de-argentina-ante-chile-la-electricidad-cuesta-hasta-un-40-menos.shtml",
+   "Bancoestado obtiene 9o lugar en marcas ciudadanas destacan presencia positiva y aporte al pais",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/10/bancoestado-obtiene-9o-lugar-en-marcas-ciudadanas-destacan-presencia-positiva-y-aporte-al-pais.shtml",
    "10-12"
   ],
   [
-   "Bernardo fontaine no hay privatizacion en el plan de recuperacion codelco es del estado",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/12/bernardo-fontaine-no-hay-privatizacion-en-el-plan-de-recuperacion-codelco-es-del-estado.shtml",
-   "12-11"
+   "Bancoestado concreto mas de 2 100 capacitaciones en educacion financiera en todo chile durante 2026",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/bancoestado-concreto-mas-de-2-100-capacitaciones-en-educacion-financiera-en-todo-chile-durante-2026.shtml",
+   "11-12"
   ],
   [
-   "Codelco suma nuevos nombres a su equipo ejecutivo y profundiza la reestructuracion de este 2026",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/27/codelco-suma-nuevos-nombres-a-su-equipo-ejecutivo-y-profundiza-la-reestructuracion-de-este-2026.shtml",
-   "27-11"
+   "Ia ciberseguridad y deuda fiscal los riesgos del escenario global que levanta el banco central",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/17/ia-ciberseguridad-y-deuda-fiscal-los-riesgos-del-escenario-global-que-levanta-el-banco-central.shtml",
+   "17-11"
+  ],
+  [
+   "Por que se cayo el sitio de afp cuprum interrupcion podria estar ligada a incidente en eeuu",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/por-que-se-cayo-el-sitio-de-afp-cuprum-interrupcion-podria-estar-ligada-a-incidente-en-eeuu.shtml",
+   "11-12"
+  ],
+  [
+   "Wall street cae tras la subida de tipos de la fed y en chile el ipsa se suma a la tendencia",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/10/wall-street-cae-tras-la-subida-de-tipos-de-la-fed-y-en-chile-el-ipsa-se-suma-a-la-tendencia.shtml",
+   "10-12"
+  ],
+  [
+   "Castigo nvidia baja a solo 1 dolar el salario anual de jensen huang hasta enero de 2028",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/10/castigo-nvidia-baja-a-solo-1-dolar-el-salario-anual-de-jensen-huang-hasta-enero-de-2028.shtml",
+   "10-12"
+  ],
+  [
+   "Las bolsas de asia se tinen de rojo tras las caidas de wall street entre dudas por la ia",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/11/las-bolsas-de-asia-se-tinen-de-rojo-tras-las-caidas-de-wall-street-entre-dudas-por-la-ia.shtml",
+   "11-12"
   ],
   [
    "Bernardo fontaine afirma que codelco perdera del orden de us 700 millones este ano por fundiciones",
@@ -60,46 +70,36 @@
    "10-12"
   ],
   [
-   "Llegaron los recortes a spotify despedira a 400 empleados y avisa que podrian haber mas",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/10/llegaron-los-recortes-a-spotify-despedira-a-400-empleados-y-avisa-que-podrian-haber-mas.shtml",
-   "10-12"
+   "Codelco abre un millon de hectareas a privados en china congreso exige resguardo del control estatal",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/21/codelco-abre-un-millon-de-hectareas-a-privados-en-china-congreso-exige-resguardo-del-control-estatal.shtml",
+   "21-11"
   ],
   [
-   "Reserva federal de eeuu aprueba alza de tasas en 25 puntos",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/09/reserva-federal-de-eeuu-aprueba-alza-de-tasas-en-25-puntos.shtml",
-   "09-12"
-  ],
-  [
-   "El ipc de estados unidos se situa en el 37 en noviembre",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/10/el-ipc-de-estados-unidos-se-situa-en-el-37-en-noviembre.shtml",
-   "10-12"
-  ],
-  [
-   "Wall street cae tras la subida de tipos de la fed y en chile el ipsa se suma a la tendencia",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/10/wall-street-cae-tras-la-subida-de-tipos-de-la-fed-y-en-chile-el-ipsa-se-suma-a-la-tendencia.shtml",
-   "10-12"
+   "Oposicion exige aclarar si visita de bill gates a chuquicamata incluyo negociaciones con privados",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/20/oposicion-exige-aclarar-si-visita-de-bill-gates-a-chuquicamata-incluyo-negociaciones-con-privados.shtml",
+   "20-11"
   ]
  ],
  "coop": [
   [
-   "Dario Amodei, líder de Anthropic, fue elegido personaje del año por la revista Time",
-   "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/dario-amodei-lider-de-anthropic-fue-elegido-personaje-del-ano-por-la/2026-12-10/203125.html",
-   "10 Dec"
+   "Informe arbitral detalló la expulsión de Igor Lichnovsky",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/informe-arbitral-detallo-la-expulsion-de-igor-lichnovsky/2026-12-11/112014.html",
+   "11 Dec"
   ],
   [
-   "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-del-futbol-chileno-para-la/2026-12-10/191853.html",
-   "10 Dec"
+   "Lollapalooza Chile anuncia sus sideshows para 2027",
+   "https://www.cooperativa.cl/noticias/magazine/festivales/lollapalooza/lollapalooza-chile-anuncia-sus-sideshows-para-2027/2026-12-11/110348.html",
+   "11 Dec"
   ],
   [
-   "Gedeón Díaz fue figura de Colo Colo en su goleada a O'Higgins y la clasificación a la final de Copa Chile",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/gedeon-diaz-fue-figura-de-colo-colo-en-su-goleada-a-o-higgins-y-la/2026-12-10/203401.html",
-   "10 Dec"
+   "Cantona recordó su patada a un hincha: Me arrepiento de no haberle dado más fuerte",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/manchester-united/cantona-recordo-su-patada-a-un-hincha-me-arrepiento-de-no-haberle-dado/2026-12-11/111042.html",
+   "11 Dec"
   ],
   [
-   "Milei cumplió tres años de presidente con Argentina en recesión y en disputa por cifras de pobreza",
-   "https://www.cooperativa.cl/noticias/mundo/argentina/javier-milei/milei-cumplio-tres-anos-de-presidente-con-argentina-en-recesion-y-en/2026-12-10/193933.html",
-   "10 Dec"
+   "Zverev y Rybakina fueron elegidos como los mejores tenistas de 2026",
+   "https://www.cooperativa.cl/noticias/deportes/tenis/torneos-atp/zverev-y-rybakina-fueron-elegidos-como-los-mejores-tenistas-de-2026/2026-12-11/104925.html",
+   "11 Dec"
   ]
  ]
 }
