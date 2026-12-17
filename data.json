@@ -1,5 +1,5 @@
 {
- "updated": "17-12-2026 16:37",
+ "updated": "17-12-2026 20:27",
  "ind": {
   "fecha": "17-12-2026",
   "uf": "41.566,06",
@@ -8,42 +8,27 @@
  },
  "resumen": [
   {
-   "t": "Chile no lo esta pasando bien walker insta al gran empresariado a generar empleo y crecimiento",
-   "d": ""
-  },
-  {
-   "t": "Empresa estatal noruega construira su mayor proyecto de energia solar en el norte de chile",
-   "d": ""
-  },
-  {
    "t": "El gran empresariado tiene nuevo lider exministro antonio walker es elegido presidente de la cpc",
    "d": ""
   },
   {
-   "t": "Bélgica estudia acciones legales contra la FIFA por \"perdonazo\" a Balogun en el Mundial",
+   "t": "Empleo crecimiento e inversion los desafios que fijo walker tras asumir la presidencia de la cpc",
    "d": ""
   },
   {
-   "t": "Nvidia repunta un 10 ante posibles planes con anthropic y dichos del secretario de comercio de eeuu",
+   "t": "Nvidia cae y la ia se despliega asi queda el ranking de las 7 empresas mas valiosas del mundo en 2026",
+   "d": ""
+  },
+  {
+   "t": "Telefonica pone a la venta la empresa de fibra onnet para sellar su salida de chile",
+   "d": ""
+  },
+  {
+   "t": "Telefonica sigue replegandose en latinoamerica y sella la venta de sus empresas en mexico",
    "d": ""
   }
  ],
  "bio": [
-  [
-   "Empresa estatal noruega construira su mayor proyecto de energia solar en el norte de chile",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/empresa-estatal-noruega-construira-su-mayor-proyecto-de-energia-solar-en-el-norte-de-chile.shtml",
-   "17-12"
-  ],
-  [
-   "Nvidia repunta un 10 ante posibles planes con anthropic y dichos del secretario de comercio de eeuu",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/nvidia-repunta-un-10-ante-posibles-planes-con-anthropic-y-dichos-del-secretario-de-comercio-de-eeuu.shtml",
-   "17-12"
-  ],
-  [
-   "Ni regalo o dia libre el aguinaldo arrasa como el beneficio mas valorado por los chilenos en navidad",
-   "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/12/17/ni-regalo-o-dia-libre-el-aguinaldo-arrasa-como-el-beneficio-mas-valorado-por-los-chilenos-en-navidad.shtml",
-   "17-12"
-  ],
   [
    "El gran empresariado tiene nuevo lider exministro antonio walker es elegido presidente de la cpc",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/el-gran-empresariado-tiene-nuevo-lider-exministro-antonio-walker-es-elegido-presidente-de-la-cpc.shtml",
@@ -55,35 +40,55 @@
    "17-12"
   ],
   [
-   "Chile no lo esta pasando bien walker insta al gran empresariado a generar empleo y crecimiento",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/chile-no-lo-esta-pasando-bien-walker-insta-al-gran-empresariado-a-generar-empleo-y-crecimiento.shtml",
+   "Empleo crecimiento e inversion los desafios que fijo walker tras asumir la presidencia de la cpc",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/17/empleo-crecimiento-e-inversion-los-desafios-que-fijo-walker-tras-asumir-la-presidencia-de-la-cpc.shtml",
    "17-12"
   ],
   [
-   "El cuestionamiento de fontaine al manejo de codelco fue un error permitir que se endeudara",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/el-cuestionamiento-de-fontaine-al-manejo-de-codelco-fue-un-error-permitir-que-se-endeudara.shtml",
+   "Nvidia se desinfla y llega a minimos de mas de ano y medio tras repunte por el retorno de jensen huang",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/nvidia-se-desinfla-y-llega-a-minimos-de-mas-de-ano-y-medio-tras-repunte-por-el-retorno-de-jensen-huang.shtml",
    "11-12"
   ],
   [
-   "Codelco niega que cierre chuquicamata en 2028 pero el congreso exige explicaciones",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/28/codelco-niega-que-cierre-chuquicamata-en-2028-pero-el-congreso-exige-explicaciones.shtml",
-   "28-11"
-  ],
-  [
-   "Codelco estudia extender operaciones en el rajo de chuquicamata hasta 2038 y niega cierre de division",
-   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/codelco-estudia-extender-operaciones-en-el-rajo-de-chuquicamata-hasta-2038-y-niega-cierre-de-division.shtml",
+   "Nvidia repunta un 10 ante posibles planes con anthropic y dichos del secretario de comercio de eeuu",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/nvidia-repunta-un-10-ante-posibles-planes-con-anthropic-y-dichos-del-secretario-de-comercio-de-eeuu.shtml",
    "17-12"
   ],
   [
-   "Cpc elige a alfredo echavarria como vicepresidente reemplazara al proximo biministro daniel mas",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/03/10/cpc-elige-a-alfredo-echavarria-como-vicepresidente-reemplazara-al-proximo-biministro-daniel-mas.shtml",
-   "10-03"
+   "Nvidia cae y la ia se despliega asi queda el ranking de las 7 empresas mas valiosas del mundo en 2026",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/nvidia-cae-y-la-ia-se-despliega-asi-queda-el-ranking-de-las-7-empresas-mas-valiosas-del-mundo-en-2026.shtml",
+   "17-12"
+  ],
+  [
+   "Telefonica pone a la venta la empresa de fibra onnet para sellar su salida de chile",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/10/09/telefonica-pone-a-la-venta-la-empresa-de-fibra-onnet-para-sellar-su-salida-de-chile.shtml",
+   "09-10"
+  ],
+  [
+   "Ceo de millicon se reunira con kast en medio de reestructuracion y despidos en movistar en chile",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/30/ceo-de-millicon-se-reunira-con-kast-en-medio-de-reestructuracion-y-despidos-en-movistar-en-chile.shtml",
+   "30-11"
+  ],
+  [
+   "Telefonica sigue replegandose en latinoamerica y sella la venta de sus empresas en mexico",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/telefonica-sigue-replegandose-en-latinoamerica-y-sella-la-venta-de-sus-empresas-en-mexico.shtml",
+   "17-12"
+  ],
+  [
+   "Ana botin la ultima de los botin al frente del banco santander se reunion con kast en la moneda",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/11/ana-botin-la-ultima-de-los-botin-al-frente-del-banco-santander-se-reunion-con-kast-en-la-moneda.shtml",
+   "11-11"
   ]
  ],
  "coop": [
   [
-   "Bélgica estudia acciones legales contra la FIFA por \"perdonazo\" a Balogun en el Mundial",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/fifa/belgica-estudia-acciones-legales-contra-la-fifa-por-perdonazo-a/2026-12-17/160103.html",
+   "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
+   "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
+   "17 Dec"
+  ],
+  [
+   "Deportes Limache tomará acciones legales por filtraciones sobre el caso de dobles contratos",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/deportes-limache/deportes-limache-tomara-acciones-legales-por-filtraciones-sobre-el-caso/2026-12-17/191644.html",
    "17 Dec"
   ]
  ]
