@@ -1,5 +1,5 @@
 {
- "updated": "18-12-2026 01:45",
+ "updated": "18-12-2026 08:01",
  "ind": {
   "fecha": "18-12-2026",
   "uf": "41.574,08",
@@ -7,6 +7,10 @@
   "eur": "1.084,96"
  },
  "resumen": [
+  {
+   "t": "Rusia le toma el gusto al vino chileno exportaciones a ese mercado crecieron un 27",
+   "d": ""
+  },
   {
    "t": "El gran empresariado tiene nuevo lider exministro antonio walker es elegido presidente de la cpc",
    "d": ""
@@ -22,13 +26,14 @@
   {
    "t": "Telefonica pone a la venta la empresa de fibra onnet para sellar su salida de chile",
    "d": ""
-  },
-  {
-   "t": "Telefonica sigue replegandose en latinoamerica y sella la venta de sus empresas en mexico",
-   "d": ""
   }
  ],
  "bio": [
+  [
+   "Rusia le toma el gusto al vino chileno exportaciones a ese mercado crecieron un 27",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/rusia-le-toma-el-gusto-al-vino-chileno-exportaciones-a-ese-mercado-crecieron-un-27.shtml",
+   "18-12"
+  ],
   [
    "El gran empresariado tiene nuevo lider exministro antonio walker es elegido presidente de la cpc",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/el-gran-empresariado-tiene-nuevo-lider-exministro-antonio-walker-es-elegido-presidente-de-la-cpc.shtml",
@@ -73,11 +78,6 @@
    "Telefonica sigue replegandose en latinoamerica y sella la venta de sus empresas en mexico",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/17/telefonica-sigue-replegandose-en-latinoamerica-y-sella-la-venta-de-sus-empresas-en-mexico.shtml",
    "17-12"
-  ],
-  [
-   "Ana botin la ultima de los botin al frente del banco santander se reunion con kast en la moneda",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/11/ana-botin-la-ultima-de-los-botin-al-frente-del-banco-santander-se-reunion-con-kast-en-la-moneda.shtml",
-   "11-11"
   ]
  ],
  "coop": [
