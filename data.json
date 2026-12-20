@@ -1,5 +1,5 @@
 {
- "updated": "20-12-2026 08:57",
+ "updated": "20-12-2026 14:10",
  "ind": {
   "fecha": "20-12-2026",
   "uf": "41.590,13",
@@ -7,10 +7,6 @@
   "eur": "1.084,96"
  },
  "resumen": [
-  {
-   "t": "Gremios empresariales apuntan al desempleo como el principal desafio para los nuevos ministros",
-   "d": ""
-  },
   {
    "t": "Por deuda de 81 millones solicitan quiebra de empresa ligada a las tradicionales galletas tip top",
    "d": ""
@@ -24,11 +20,30 @@
    "d": ""
   },
   {
-   "t": "China rechazó sanciones de EE.UU. contra empresas que importan paneles solares a Cuba",
+   "t": "Pensar que va a cambiar en 2 o 3 anos es una falacia el futuro de la crisis del vino segun vina vik",
+   "d": ""
+  },
+  {
+   "t": "Saborear la cultura de las vides la apuesta de los vinedos por el enoturismo ante la crisis del vino",
    "d": ""
   }
  ],
  "bio": [
+  [
+   "Pensar que va a cambiar en 2 o 3 anos es una falacia el futuro de la crisis del vino segun vina vik",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/20/pensar-que-va-a-cambiar-en-2-o-3-anos-es-una-falacia-el-futuro-de-la-crisis-del-vino-segun-vina-vik.shtml",
+   "20-12"
+  ],
+  [
+   "Saborear la cultura de las vides la apuesta de los vinedos por el enoturismo ante la crisis del vino",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/13/saborear-la-cultura-de-las-vides-la-apuesta-de-los-vinedos-por-el-enoturismo-ante-la-crisis-del-vino.shtml",
+   "13-12"
+  ],
+  [
+   "La encrucijada del vino chileno busca reinventarse y liderar en plena crisis global del alcohol",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/19/la-encrucijada-del-vino-chileno-busca-reinventarse-y-liderar-en-plena-crisis-global-del-alcohol.shtml",
+   "19-11"
+  ],
   [
    "El dolar en chile cierra un mes completo sobre la luca por primera vez en la historia",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/el-dolar-en-chile-cierra-un-mes-completo-sobre-la-luca-por-primera-vez-en-la-historia.shtml",
@@ -63,28 +78,28 @@
    "Vicepresidente del bc tras baja en proyeccion del pib para 2027 ojala equivocarnos y el pais crezca",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/vicepresidente-del-bc-tras-baja-en-proyeccion-del-pib-para-2027-ojala-equivocarnos-y-el-pais-crezca.shtml",
    "18-12"
-  ],
-  [
-   "Gremios empresariales apuntan al desempleo como el principal desafio para los nuevos ministros",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/gremios-empresariales-apuntan-al-desempleo-como-el-principal-desafio-para-los-nuevos-ministros.shtml",
-   "18-12"
-  ],
-  [
-   "Griffith jones recomienda a quiroz que se compre la teoria general de keynes y la lea en vacaciones",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/griffith-jones-recomienda-a-quiroz-que-se-compre-la-teoria-general-de-keynes-y-la-lea-en-vacaciones.shtml",
-   "18-12"
-  ],
-  [
-   "Kast anuncia proyecto de nuevo bono por nino de hasta 100 mil en caso de padres cesantes",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/kast-anuncia-proyecto-de-nuevo-bono-por-nino-de-hasta-100-mil-en-caso-de-padres-cesantes.shtml",
-   "18-12"
   ]
  ],
  "coop": [
   [
-   "China rechazó sanciones de EE.UU. contra empresas que importan paneles solares a Cuba",
-   "https://www.cooperativa.cl/noticias/mundo/cuba/relaciones-exteriores/china-rechazo-sanciones-de-ee-uu-contra-empresas-que-importan-paneles/2026-12-19/225100.html",
-   "19 Dec"
+   "Ministro de Minería tras inspeccionar Los Bronces: \"Hemos comprobado que la situación es gravísima e inaceptable\"",
+   "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/ministro-de-mineria-tras-inspeccionar-los-bronces-hemos-comprobado-que/2026-12-20/134217.html",
+   "20 Dec"
+  ],
+  [
+   "Irán prohíbe la venta y distribución de \"GTA VI\" por su contenido sexual y violento",
+   "https://www.cooperativa.cl/noticias/tecnologia/industria/videojuegos/iran-prohibe-la-venta-y-distribucion-de-gta-vi-por-su-contenido-sexual/2026-12-20/134951.html",
+   "20 Dec"
+  ],
+  [
+   "Osorio brilló con un doblete, pero Crystal Palace empató y sigue en zona de descenso",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/osorio-brillo-con-un-doblete-pero-crystal-palace-empato-y-sigue-en-zona/2026-12-20/132734.html",
+   "20 Dec"
+  ],
+  [
+   "Adolescente de 15 años fue detenido por participar de violentos robos a domicilios en San Bernardo",
+   "https://www.cooperativa.cl/noticias/pais/policial/robos/adolescente-de-15-anos-fue-detenido-por-participar-de-violentos-robos-a/2026-12-20/130538.html",
+   "20 Dec"
   ]
  ]
 }
