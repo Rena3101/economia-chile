@@ -1,5 +1,5 @@
 {
- "updated": "22-12-2026 18:50",
+ "updated": "22-12-2026 23:01",
  "ind": {
   "fecha": "22-12-2026",
   "uf": "41.606,18",
@@ -7,6 +7,10 @@
   "eur": "1.075,64"
  },
  "resumen": [
+  {
+   "t": "Airbus cae en bolsa tras otro problema en los a320 se suma a fallo que involucro a miles de aviones",
+   "d": ""
+  },
   {
    "t": "El ipc vario 06 en noviembre y empujo la inflacion anual al 48",
    "d": ""
@@ -20,15 +24,21 @@
    "d": ""
   },
   {
-   "t": "Senado aprueba a juan andres fontaine como nuevo consejero del banco central",
-   "d": ""
-  },
-  {
-   "t": "En la previa a navidad y ano nuevo sube la canasta basica y se encarecen los zapallos y tomates",
+   "t": "Airbus contra el tiempo necesita entregar 90 aviones en 10 dias para cumplir su objetivo de 2026",
    "d": ""
   }
  ],
  "bio": [
+  [
+   "Airbus cae en bolsa tras otro problema en los a320 se suma a fallo que involucro a miles de aviones",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/12/01/airbus-cae-en-bolsa-tras-otro-problema-en-los-a320-se-suma-a-fallo-que-involucro-a-miles-de-aviones.shtml",
+   "01-12"
+  ],
+  [
+   "Airbus contra el tiempo necesita entregar 90 aviones en 10 dias para cumplir su objetivo de 2026",
+   "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/22/airbus-contra-el-tiempo-necesita-entregar-90-aviones-en-10-dias-para-cumplir-su-objetivo-de-2026.shtml",
+   "22-12"
+  ],
   [
    "El ipc vario 06 en noviembre y empujo la inflacion anual al 48",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/el-ipc-vario-06-en-noviembre-y-empujo-la-inflacion-anual-al-48.shtml",
@@ -68,37 +78,27 @@
    "Inflacion dolar e independencia los tres desafios de juan andres fontaine en el banco central",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/17/inflacion-dolar-e-independencia-los-tres-desafios-de-juan-andres-fontaine-en-el-banco-central.shtml",
    "17-12"
-  ],
-  [
-   "Ha exigido decisiones dificiles rosanna costa se despide en el senado tras 5 anos al mando del bc",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/16/ha-exigido-decisiones-dificiles-rosanna-costa-se-despide-en-el-senado-tras-5-anos-al-mando-del-bc.shtml",
-   "16-12"
-  ],
-  [
-   "Senado aprueba a juan andres fontaine como nuevo consejero del banco central",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/22/senado-aprueba-a-juan-andres-fontaine-como-nuevo-consejero-del-banco-central.shtml",
-   "22-12"
   ]
  ],
  "coop": [
   [
-   "Colo Colo tiene a su primer refuerzo: Oficializó a Arnaldo Castillo",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-tiene-a-su-primer-refuerzo-oficializo-a-arnaldo-castillo/2026-12-22/133252.html",
+   "El Bosque: Hombre fue asesinado en la vía pública con un tiro en la cabeza",
+   "https://www.cooperativa.cl/noticias/pais/policial/homicidios/el-bosque-hombre-fue-asesinado-en-la-via-publica-con-un-tiro-en-la/2026-12-22/224852.html",
    "22 Dec"
   ],
   [
-   "Argentinos celebraron las condenas a acusados de la muerte de Maradona",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/maradona/argentinos-celebraron-las-condenas-a-acusados-de-la-muerte-de-maradona/2026-12-22/133218.html",
+   "Se aclaró misterioso y cruento homicidio: incluyó secuestro y resistencia",
+   "https://www.cooperativa.cl/noticias/pais/policial/homicidios/se-aclaro-misterioso-y-cruento-homicidio-incluyo-secuestro-y-resistencia/2026-12-22/222528.html",
    "22 Dec"
   ],
   [
-   "Así se verá el villano \"Ganondorf\" en la película de \"The Legend of Zelda\"",
-   "https://www.cooperativa.cl/noticias/magazine/cine/asi-se-vera-el-villano-ganondorf-en-la-pelicula-de-the-legend-of/2026-12-22/132028.html",
+   "Delincuente de 19 años es acusado de asaltar y violar a un hombre de 62 en Viña del Mar",
+   "https://www.cooperativa.cl/noticias/pais/policial/delitos-sexuales/delincuente-de-19-anos-es-acusado-de-asaltar-y-violar-a-un-hombre-de-62/2026-12-22/221445.html",
    "22 Dec"
   ],
   [
-   "Esteban Abarzúa fue elegido Premio Nacional de Periodismo Deportivo 2026",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/esteban-abarzua-fue-elegido-premio-nacional-de-periodismo-deportivo-2026/2026-12-22/132352.html",
+   "Santiago Wanderers anunció a tres refuerzos para la temporada 2027",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/santiago-wanderers/santiago-wanderers-anuncio-a-tres-refuerzos-para-la-temporada-2027/2026-12-22/221512.html",
    "22 Dec"
   ]
  ]
