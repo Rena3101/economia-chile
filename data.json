@@ -1,12 +1,20 @@
 {
- "updated": "23-12-2026 19:43",
+ "updated": "24-12-2026 00:04",
  "ind": {
-  "fecha": "23-12-2026",
+  "fecha": "24-12-2026",
   "uf": "41.614,21",
   "usd": "1.010,87",
   "eur": "1.081,49"
  },
  "resumen": [
+  {
+   "t": "Microempresas son las unicas que aumentan puestos de trabajo en medio de crisis laboral",
+   "d": ""
+  },
+  {
+   "t": "Cinco regiones enfrentan doble exclusion del empleo femenino alta desocupacion y baja ocupacion",
+   "d": ""
+  },
   {
    "t": "Alivio para el bolsillo enap anuncia importante baja de 335 por litro en las bencinas",
    "d": ""
@@ -18,17 +26,24 @@
   {
    "t": "Enap anuncia alzas en combustibles de cara a navidad y ano nuevo",
    "d": ""
-  },
-  {
-   "t": "La empresa mediatica de trump toma prestados us450 millones de dos grandes empresas de criptomonedas",
-   "d": ""
-  },
-  {
-   "t": "Millones de ninos en eeuu recibiran acciones de spacex y anthropic en sus cuentas trump",
-   "d": ""
   }
  ],
  "bio": [
+  [
+   "Microempresas son las unicas que aumentan puestos de trabajo en medio de crisis laboral",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/21/microempresas-son-las-unicas-que-aumentan-puestos-de-trabajo-en-medio-de-crisis-laboral.shtml",
+   "21-12"
+  ],
+  [
+   "13 millones de personas cayeron en la informalidad durante la primera mitad de 2026 en latinoamerica",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/22/13-millones-de-personas-cayeron-en-la-informalidad-durante-la-primera-mitad-de-2026-en-latinoamerica.shtml",
+   "22-12"
+  ],
+  [
+   "Cinco regiones enfrentan doble exclusion del empleo femenino alta desocupacion y baja ocupacion",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/cinco-regiones-enfrentan-doble-exclusion-del-empleo-femenino-alta-desocupacion-y-baja-ocupacion.shtml",
+   "23-12"
+  ],
   [
    "Alivio para el bolsillo enap anuncia importante baja de 335 por litro en las bencinas",
    "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/12/02/alivio-para-el-bolsillo-enap-anuncia-importante-baja-de-335-por-litro-en-las-bencinas.shtml",
@@ -63,32 +78,27 @@
    "Millones de ninos en eeuu recibiran acciones de spacex y anthropic en sus cuentas trump",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/22/millones-de-ninos-en-eeuu-recibiran-acciones-de-spacex-y-anthropic-en-sus-cuentas-trump.shtml",
    "22-12"
-  ],
-  [
-   "El pib de estados unidos crece 1 en el tercer trimestre ante el alza de la inversion y el gasto",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/el-pib-de-estados-unidos-crece-1-en-el-tercer-trimestre-ante-el-alza-de-la-inversion-y-el-gasto.shtml",
-   "23-12"
-  ],
-  [
-   "Hyundai new i20 saca cuatro estrellas de seguridad y estrena pruebas mas exigentes de latin ncap",
-   "https://www.biobiochile.cl/noticias/economia/mercado-automotriz/2026/12/23/hyundai-new-i20-saca-cuatro-estrellas-de-seguridad-y-estrena-pruebas-mas-exigentes-de-latin-ncap.shtml",
-   "23-12"
-  ],
-  [
-   "Petroleo de texas baja 308 despues de que trump dijera que no hay un plan inmediato sobre iran",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/petroleo-de-texas-baja-308-despues-de-que-trump-dijera-que-no-hay-un-plan-inmediato-sobre-iran.shtml",
-   "23-12"
   ]
  ],
  "coop": [
   [
-   "Bencinas aumentarán de precio en víspera de Navidad",
-   "https://www.cooperativa.cl/noticias/pais/consumidores/combustibles/bencinas-aumentaran-de-precio-en-vispera-de-navidad/2026-12-23/173551.html",
+   "Por primera vez en 80 años, una mujer lidera la ONU: Catherine Pollard juró como secretaria general",
+   "https://www.cooperativa.cl/noticias/mundo/organismos-internacionales/onu/por-primera-vez-en-80-anos-una-mujer-lidera-la-onu-catherine-pollard/2026-12-23/232242.html",
    "23 Dec"
   ],
   [
-   "\"Mercado a un Metro\" despliega ferias navideñas en 27 estaciones con productos hechos a mano",
-   "https://www.cooperativa.cl/noticias/economia/pymes/mercado-a-un-metro-despliega-ferias-navidenas-en-27-estaciones-con/2026-12-23/165038.html",
+   "\"Se transformó en un calvario\": Camilo Huerta anunció fin de demanda de Marité Matus",
+   "https://www.cooperativa.cl/noticias/magazine/personajes/se-transformo-en-un-calvario-camilo-huerta-anuncio-fin-de-demanda-de/2026-12-23/225434.html",
+   "23 Dec"
+  ],
+  [
+   "Fuertes vientos provocaron caída de árboles y postes en La Araucanía",
+   "https://www.cooperativa.cl/noticias/pais/region-de-la-araucania/fuertes-vientos-provocaron-caida-de-arboles-y-postes-en-la-araucania/2026-12-23/222619.html",
+   "23 Dec"
+  ],
+  [
+   "Robinho salió por primera vez de prisión tras casi tres años encarcelado por violación",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/exfutbolistas/robinho-salio-por-primera-vez-de-prision-tras-casi-tres-anos-encarcelado/2026-12-23/221444.html",
    "23 Dec"
   ]
  ]
