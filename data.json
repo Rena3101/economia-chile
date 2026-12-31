@@ -1,12 +1,16 @@
 {
- "updated": "30-12-2026 23:20",
+ "updated": "31-12-2026 07:26",
  "ind": {
-  "fecha": "30-12-2026",
-  "uf": "41.670,46",
+  "fecha": "31-12-2026",
+  "uf": "41.678,50",
   "usd": "1.021,95",
   "eur": "1.086,83"
  },
  "resumen": [
+  {
+   "t": "Se modera la contraccion minera produccion de cobre sube por tercer mes consecutivo",
+   "d": ""
+  },
   {
    "t": "Sii transparentara las compraventas usadas para fijar el avaluo de terrenos y calcular contribuciones",
    "d": ""
@@ -20,19 +24,25 @@
    "d": ""
   },
   {
-   "t": "Reavaluo de bienes raices 2027 sii modifica criterios para calcular el valor fiscal de una propiedad",
-   "d": ""
-  },
-  {
-   "t": "El dolar se fortalece a nivel global tras ataque de eeuu a cuba en chile repunta hacia los 1 020",
+   "t": "Direccion del trabajo flexibiliza los procedimientos para solicitar jornadas excepcionales",
    "d": ""
   }
  ],
  "bio": [
   [
+   "Se modera la contraccion minera produccion de cobre sube por tercer mes consecutivo",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/se-modera-la-contraccion-minera-produccion-de-cobre-sube-por-tercer-mes-consecutivo.shtml",
+   "30-12"
+  ],
+  [
    "Ante nuevo repunte de la inflacion los peajes y tag se reajustaran un 48 en 2027",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/29/ante-nuevo-repunte-de-la-inflacion-los-peajes-y-tag-se-reajustaran-un-48-en-2027.shtml",
    "29-12"
+  ],
+  [
+   "Direccion del trabajo flexibiliza los procedimientos para solicitar jornadas excepcionales",
+   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/direccion-del-trabajo-flexibiliza-los-procedimientos-para-solicitar-jornadas-excepcionales.shtml",
+   "30-12"
   ],
   [
    "Sii transparentara las compraventas usadas para fijar el avaluo de terrenos y calcular contribuciones",
@@ -68,38 +78,28 @@
    "Profesor tomas rau exministro retomaria su vida academica tras la renuncia al gobierno",
    "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/profesor-tomas-rau-exministro-retomaria-su-vida-academica-tras-la-renuncia-al-gobierno.shtml",
    "24-12"
-  ],
-  [
-   "Un ano complejo intenso y alucinante exministro rau realiza balance y confirma que vuelve a la uc",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/un-ano-complejo-intenso-y-alucinante-exministro-rau-realiza-balance-y-confirma-que-vuelve-a-la-uc.shtml",
-   "30-12"
-  ],
-  [
-   "Sna emplaza a anglo american y dice que fondo de us100 millones no reemplaza la reparacion de danos",
-   "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/sna-emplaza-a-anglo-american-y-dice-que-fondo-de-us100-millones-no-reemplaza-la-reparacion-de-danos.shtml",
-   "30-12"
   ]
  ],
  "coop": [
   [
+   "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
+   "https://www.cooperativa.cl/noticias/magazine/personajes/estan-a-la-venta-tonka-tomicic-rompio-el-silencio-por-supuesto-negocio/2026-12-31/000933.html",
+   "31 Dec"
+  ],
+  [
+   "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
+   "https://www.cooperativa.cl/noticias/magazine/personajes/lo-mas-sano-fue-renunciar-rodrigo-gallina-hizo-mea-culpa-tras/2026-12-30/235122.html",
+   "30 Dec"
+  ],
+  [
+   "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
+   "https://www.cooperativa.cl/noticias/pais/policial/trabajador-fallecio-tras-intoxicarse-en-sala-de-bombas-de-un-edificio/2026-12-30/180421.html",
+   "30 Dec"
+  ],
+  [
    "Chile no firmó declaración del Escudo de las Américas sobre Cuba por \"limitaciones de tiempo\"",
    "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/chile-no-firmo-declaracion-del-escudo-de-las-americas-sobre-cuba-por/2026-12-30/222141.html",
    "30 Dec"
-  ],
-  [
-   "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
-   "https://www.cooperativa.cl/noticias/pais/vivienda/lirquen-instalan-primera-piedra-de-la-reconstruccion-del-conjunto/2026-12-30/214455.html",
-   "30 Dec"
-  ],
-  [
-   "¡Para reír en el final de año! Los mejores memes deportivos del 2026",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/para-reir-en-el-final-de-ano-los-mejores-memes-deportivos-del-2026/2026-12-30/155243.html",
-   "30 Dec"
-  ],
-  [
-   "Con Zampedri en el top: Los máximos goleadores del fútbol mundial en 2026",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/con-zampedri-en-el-top-los-maximos-goleadores-del-futbol-mundial-en-2026/2026-12-28/230428.html",
-   "28 Dec"
   ]
  ]
 }
