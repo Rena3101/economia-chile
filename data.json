@@ -1,5 +1,5 @@
 {
- "updated": "01-01-2027 13:33",
+ "updated": "01-01-2027 19:37",
  "ind": {
   "fecha": "01-01-2027",
   "uf": "41.686,55",
@@ -12,11 +12,7 @@
    "d": ""
   },
   {
-   "t": "Guardia de seguridad murió tras ataque armado en supermercado de Puente Alto",
-   "d": ""
-  },
-  {
-   "t": "Unión Española reforzó su defensa con exjugador de Cobreloa",
+   "t": "Desde este mes cuentas de la luz bajan en 13 regiones pero tres tendran importantes alzas",
    "d": ""
   },
   {
@@ -26,9 +22,18 @@
   {
    "t": "Quien era warren buffett el oraculo de omaha que convirtio la paciencia en una fortuna",
    "d": ""
+  },
+  {
+   "t": "A la sombra de los conflictos de intereses cuanto se ha enriquecido donald trump en la casa blanca",
+   "d": ""
   }
  ],
  "bio": [
+  [
+   "Desde este mes cuentas de la luz bajan en 13 regiones pero tres tendran importantes alzas",
+   "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2027/01/01/desde-este-mes-cuentas-de-la-luz-bajan-en-13-regiones-pero-tres-tendran-importantes-alzas.shtml",
+   "01-01"
+  ],
   [
    "Muere el billonario warren buffet exdirector ejecutivo de berkshire hathaway a los 96 anos",
    "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/01/muere-el-billonario-warren-buffet-exdirector-ejecutivo-de-berkshire-hathaway-a-los-96-anos.shtml",
@@ -73,22 +78,27 @@
    "Regulador da luz verde a las afp para recalculo extraordinario de pensiones tras desplome del fondo e",
    "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/11/10/regulador-da-luz-verde-a-las-afp-para-recalculo-extraordinario-de-pensiones-tras-desplome-del-fondo-e.shtml",
    "10-11"
-  ],
-  [
-   "Se extiende el plazo recalculo extraordinario de pensiones se podra solicitar hasta marzo de 2027",
-   "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/12/31/se-extiende-el-plazo-recalculo-extraordinario-de-pensiones-se-podra-solicitar-hasta-marzo-de-2027.shtml",
-   "31-12"
   ]
  ],
  "coop": [
   [
-   "Guardia de seguridad murió tras ataque armado en supermercado de Puente Alto",
-   "https://www.cooperativa.cl/noticias/pais/policial/guardia-de-seguridad-murio-tras-ataque-armado-en-supermercado-de-puente/2027-01-01/113212.html",
+   "Prisión preventiva para sujeto de 60 años por femicidio frustrado en Longaví: víctima sigue en riesgo vital",
+   "https://www.cooperativa.cl/noticias/pais/region-del-maule/prision-preventiva-para-sujeto-de-60-anos-por-femicidio-frustrado-en/2027-01-01/175301.html",
    "01 Jan"
   ],
   [
-   "Unión Española reforzó su defensa con exjugador de Cobreloa",
-   "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/union-espanola-reforzo-su-defensa-con-exjugador-de-cobreloa/2027-01-01/114533.html",
+   "Leeds venció a Everton e igualó un registro histórico de victorias en Premier League",
+   "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/leeds-vencio-a-everton-e-igualo-un-registro-historico-de-victorias-en/2027-01-01/191017.html",
+   "01 Jan"
+  ],
+  [
+   "Cuba admitió fabricar drones en instalación atacada por EE.UU., pero afirmó que son \"defensivos\"",
+   "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-admitio-fabricar-drones-en-instalacion-atacada-por-ee-uu-pero/2027-01-01/160732.html",
+   "01 Jan"
+  ],
+  [
+   "Así fue el monumental show de 5.000 drones para recibir el Año Nuevo en Hong Kong",
+   "https://www.cooperativa.cl/noticias/mundo/china/asi-fue-el-monumental-show-de-5-000-drones-para-recibir-el-ano-nuevo-en/2027-01-01/180742.html",
    "01 Jan"
   ]
  ]
